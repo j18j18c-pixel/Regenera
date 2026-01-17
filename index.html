@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>REGENERA | Desarrollo Territorial Sostenible</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+:root{
+  --verde:#1f6f54;
+  --verde-claro:#2fa37c;
+  --tierra:#8b6b4a;
+  --gris:#f4f6f5;
+  --oscuro:#1c1c1c;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family: 'Segoe UI', sans-serif;
+  color:var(--oscuro);
+  line-height:1.6;
+}
+header{
+  background:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:#fff;
+}
+header::after{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,.45);
+}
+.hero{
+  position:relative;
+  z-index:2;
+  max-width:900px;
+}
+.hero h1{
+  font-size:3.5rem;
+  letter-spacing:2px;
+}
+.hero p{
+  font-size:1.3rem;
+  margin:20px 0;
+}
+.btn{
+  display:inline-block;
+  margin:10px;
+  padding:15px 30px;
+  background:var(--verde);
+  color:#fff;
+  text-decoration:none;
+  border-radius:30px;
+  transition:.3s;
+}
+.btn:hover{background:var(--verde-claro)}
+section{
+  padding:80px 10%;
+}
+.section-light{background:var(--gris)}
+.section-dark{
+  background:var(--verde);
+  color:#fff;
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:40px;
+  align-items:center;
+}
+img{
+  width:100%;
+  border-radius:20px;
+}
+h2{
+  font-size:2.5rem;
+  margin-bottom:20px;
+}
+.card{
+  background:#fff;
+  padding:30px;
+  border-radius:20px;
+  box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+.card i{
+  font-size:2.5rem;
+  color:var(--verde);
+  margin-bottom:15px;
+}
+.stats{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:30px;
+  text-align:center;
+}
+.stats div{
+  background:#fff;
+  padding:40px;
+  border-radius:20px;
+}
+footer{
+  background:#111;
+  color:#fff;
+  text-align:center;
+  padding:40px 10%;
+}
+footer p{opacity:.7}
+@media(max-width:768px){
+  .hero h1{font-size:2.5rem}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="hero">
+    <h1>REGENERA</h1>
+    <p>Desarrollo Territorial Sostenible para Comunidades con Futuro</p>
+    <a href="#modelo" class="btn">Conoce el Modelo</a>
+    <a href="#contacto" class="btn">Súmate</a>
+  </div>
+</header>
+
+<section class="section-light">
+  <div class="grid">
+    <div>
+      <h2>¿Qué es REGENERA?</h2>
+      <p>
+        REGENERA es una iniciativa integral de desarrollo territorial sostenible
+        que articula infraestructura, innovación tecnológica y capital social
+        para transformar comunidades rurales y semiurbanas en América Latina.
+      </p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80">
+  </div>
+</section>
+
+<section>
+  <h2 style="text-align:center">El Problema Territorial</h2>
+  <div class="grid">
+    <div class="card">
+      <i class="fas fa-road"></i>
+      <h3>Infraestructura</h3>
+      <p>Carencias en conectividad, energía y servicios básicos.</p>
+    </div>
+    <div class="card">
+      <i class="fas fa-microchip"></i>
+      <h3>Tecnología</h3>
+      <p>Brechas digitales que limitan productividad y competitividad.</p>
+    </div>
+    <div class="card">
+      <i class="fas fa-hand-holding-usd"></i>
+      <h3>Financiamiento</h3>
+      <p>Acceso restringido a capital y modelos de inversión.</p>
+    </div>
+    <div class="card">
+      <i class="fas fa-users"></i>
+      <h3>Capital Social</h3>
+      <p>Fragmentación organizativa y baja cohesión comunitaria.</p>
+    </div>
+  </div>
+</section>
+
+<section id="modelo" class="section-light">
+  <h2 style="text-align:center">Modelo REGENERA</h2>
+  <div class="grid">
+    <div class="card">
+      <i class="fas fa-leaf"></i>
+      <h3>Territorio e Infraestructura</h3>
+      <p>Caminos, energía limpia, agua, vivienda y conectividad.</p>
+    </div>
+    <div class="card">
+      <i class="fas fa-lightbulb"></i>
+      <h3>Innovación y Tecnología</h3>
+      <p>Datos, digitalización, productividad y conocimiento aplicado.</p>
+    </div>
+    <div class="card">
+      <i class="fas fa-people-arrows"></i>
+      <h3>Capital Social y Financiero</h3>
+      <p>Alianzas, gobernanza local e inversión de impacto.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section-dark">
+  <h2 style="text-align:center">Impacto Esperado</h2>
+  <div class="stats">
+    <div><h3>+ Empleo Digno</h3></div>
+    <div><h3>+ Productividad</h3></div>
+    <div><h3>+ Resiliencia</h3></div>
+    <div><h3>+ Sostenibilidad</h3></div>
+  </div>
+</section>
+
+<section class="section-light">
+  <div class="grid">
+    <img src="https://images.unsplash.com/photo-1590402494610-2c378a9114c6?auto=format&fit=crop&w=1200&q=80">
+    <div>
+      <h2>Alianzas Estratégicas</h2>
+      <p>
+        REGENERA trabaja con gobiernos, inversionistas, comunidades,
+        academia y organizaciones sociales para generar impacto
+        sostenible y escalable.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="contacto">
+  <h2 style="text-align:center">Construyamos el Futuro del Territorio</h2>
+  <p style="text-align:center">
+    El desarrollo sostenible comienza con decisiones estratégicas hoy.
+  </p>
+  <div style="text-align:center">
+    <a href="#" class="btn">Contacto Institucional</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 REGENERA · Desarrollo Territorial Sostenible</p>
+</footer>
+
+</body>
+</html>
